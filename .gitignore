@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+*.log
+reports/
+data/chroma/
